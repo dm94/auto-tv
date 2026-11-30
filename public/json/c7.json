@@ -15,9 +15,9 @@
     "durationSeconds": 2202
   },
   {
-    "videoId": "ST1EJuQUb1o",
-    "title": "Los peligros de la IA | ¿Qué hay realmente en juego? | RTVE Noticias",
-    "durationSeconds": 445
+    "videoId": "eYtkBCrMKUc",
+    "title": "¿IA fuera de control? Los expertos en inteligencia artificial hacen sonar la alarma | DW Documental",
+    "durationSeconds": 5332
   },
   {
     "videoId": "H9DFMEyWl68",
@@ -25,9 +25,14 @@
     "durationSeconds": 2272
   },
   {
-    "videoId": "4uJHS2_034Y",
-    "title": "La INTELIGENCIA ARTIFICIAL y el riesgo de un COLAPSO INFORMÁTICO MUNDIAL",
-    "durationSeconds": 811
+    "videoId": "ST1EJuQUb1o",
+    "title": "Los peligros de la IA | ¿Qué hay realmente en juego? | RTVE Noticias",
+    "durationSeconds": 445
+  },
+  {
+    "videoId": "7V1UmcQmxxQ",
+    "title": "NOTICIAS IA: NVIDIA en crisis por el despido de Jensen Huang",
+    "durationSeconds": 1891
   },
   {
     "videoId": "cJ58S4x2JQg",
@@ -35,18 +40,13 @@
     "durationSeconds": 1001
   },
   {
-    "videoId": "-q8fMOh3sjc",
-    "title": "NOTICIAS IA: Ya puedes controlar tu ordenador hablando con la voz en ChaGPT Work",
-    "durationSeconds": 2168
+    "videoId": "4uJHS2_034Y",
+    "title": "La INTELIGENCIA ARTIFICIAL y el riesgo de un COLAPSO INFORMÁTICO MUNDIAL",
+    "durationSeconds": 811
   },
   {
-    "videoId": "zNZDFlv1JMk",
-    "title": "¿La inteligencia artificial podría matarnos? La advertencia que preocupa al mundo",
-    "durationSeconds": 2162
-  },
-  {
-    "videoId": "tgmgr06Cg1I",
-    "title": "Por qué preocupa que la IA pueda amenazar a la humanidad y qué tan real es ese temor",
-    "durationSeconds": 396
+    "videoId": "2I4qMBiK6hg",
+    "title": "AI out of control? - Why Artificial Intelligence experts are sounding the alarm | DW Documentary",
+    "durationSeconds": 5332
   }
 ]
