@@ -5,19 +5,9 @@
     "durationSeconds": 89
   },
   {
-    "videoId": "rMZHIjz9tls",
-    "title": "Investigadores de Anthropic alertan de que la IA podría aniquilar a la humanidad | RTVE Noticias",
-    "durationSeconds": 104
-  },
-  {
     "videoId": "ST1EJuQUb1o",
     "title": "Los peligros de la IA | ¿Qué hay realmente en juego? | RTVE Noticias",
     "durationSeconds": 445
-  },
-  {
-    "videoId": "e3bEMlEpoLI",
-    "title": "NOTICIAS IA: La IA podría haber roto las matemáticas que protegen internet",
-    "durationSeconds": 1437
   },
   {
     "videoId": "V-MezVIfXCQ",
@@ -30,6 +20,21 @@
     "durationSeconds": 2648
   },
   {
+    "videoId": "B2cVJKdmTo4",
+    "title": "Un modelo de Open AI se rebela y causa un ciberataque “sin precedentes” | RTVE Noticias",
+    "durationSeconds": 106
+  },
+  {
+    "videoId": "_K3kpcbQVdQ",
+    "title": "NOTICIAS IA: Google presenta GENIE 4 y CARBON arrasa en los benchmarks",
+    "durationSeconds": 2202
+  },
+  {
+    "videoId": "H9DFMEyWl68",
+    "title": "NOTICIAS IA: El Nuevo OpenAI ASTRA hace posible lo imposible",
+    "durationSeconds": 2272
+  },
+  {
     "videoId": "7V1UmcQmxxQ",
     "title": "NOTICIAS IA: NVIDIA en crisis por el despido de Jensen Huang",
     "durationSeconds": 1891
@@ -40,13 +45,8 @@
     "durationSeconds": 109
   },
   {
-    "videoId": "H9DFMEyWl68",
-    "title": "NOTICIAS IA: El Nuevo OpenAI ASTRA hace posible lo imposible",
-    "durationSeconds": 2272
-  },
-  {
-    "videoId": "_K3kpcbQVdQ",
-    "title": "NOTICIAS IA: Google presenta GENIE 4 y CARBON arrasa en los benchmarks",
-    "durationSeconds": 2202
+    "videoId": "Tg0RDFEhqkA",
+    "title": "NOTICIAS IA: ¿La IA nos Matará a TODOS?",
+    "durationSeconds": 1719
   }
 ]
