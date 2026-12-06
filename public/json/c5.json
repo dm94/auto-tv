@@ -1,10 +1,5 @@
 [
   {
-    "videoId": "ZgSAD7QTjI4",
-    "title": "Mi MEJOR Tutorial de PROGRAMACIÓN 📲",
-    "durationSeconds": 422
-  },
-  {
     "videoId": "p2WA672HrdI",
     "title": "La forma CORRECTA de programar con IA en 2026: Spec Driven Development",
     "durationSeconds": 1110
@@ -20,9 +15,9 @@
     "durationSeconds": 392
   },
   {
-    "videoId": "hnlP1A9P1a4",
-    "title": "¡Llegó .NET 11! Estas son sus novedades más importantes #inteligenciaartificial #programacion",
-    "durationSeconds": 144
+    "videoId": "RKmDuJvQK74",
+    "title": "Aquí las novedades de AWS para desarrolladores en el re:Invent 2026.",
+    "durationSeconds": 116
   },
   {
     "videoId": "OB2azvOLOc8",
@@ -30,14 +25,19 @@
     "durationSeconds": 70
   },
   {
-    "videoId": "009dhtgoQq0",
-    "title": "DJayPro 6. la evolución en los programas de DJ. que novedades nos presenta este programa. ",
-    "durationSeconds": 252
+    "videoId": "hnlP1A9P1a4",
+    "title": "¡Llegó .NET 11! Estas son sus novedades más importantes #inteligenciaartificial #programacion",
+    "durationSeconds": 144
   },
   {
-    "videoId": "0iUQgl9wBbI",
-    "title": "Curso Gratis de Programación: Aprende a Programar Desde Cero (2026)",
-    "durationSeconds": 7926
+    "videoId": "jczKNcFtFoo",
+    "title": "Las mejores novedades de programación del 2021 | #laFunción 7x15",
+    "durationSeconds": 3584
+  },
+  {
+    "videoId": "n_LhTlzYotI",
+    "title": "Codex NO ES SOLO PARA PROGRAMAR. Así puedes crear agentes",
+    "durationSeconds": 1031
   },
   {
     "videoId": "G7SJjn-yH5k",
@@ -45,8 +45,8 @@
     "durationSeconds": 652
   },
   {
-    "videoId": "Muu46DqYLe4",
-    "title": "DeepSeek vuelve a pegar fuerte: el nuevo modelo de programación de código abierto supera a Claude!",
-    "durationSeconds": 1012
+    "videoId": "0iUQgl9wBbI",
+    "title": "Curso Gratis de Programación: Aprende a Programar Desde Cero (2026)",
+    "durationSeconds": 7926
   }
 ]
