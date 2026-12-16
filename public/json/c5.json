@@ -20,9 +20,19 @@
     "durationSeconds": 70
   },
   {
+    "videoId": "6S7LjLLw20A",
+    "title": "Atacan servidores de Vite y Microsoft parcha un récord de 1541 fallas",
+    "durationSeconds": 909
+  },
+  {
     "videoId": "g1CB56QpRVU",
     "title": "Curso de Programación en series YAMAHA PSR SX720 y todas las series SX",
     "durationSeconds": 4703
+  },
+  {
+    "videoId": "Muu46DqYLe4",
+    "title": "DeepSeek vuelve a pegar fuerte: el nuevo modelo de programación de código abierto supera a Claude!",
+    "durationSeconds": 1012
   },
   {
     "videoId": "FB8PLSVSsdo",
@@ -30,23 +40,13 @@
     "durationSeconds": 2081
   },
   {
-    "videoId": "G7SJjn-yH5k",
-    "title": "NUEVAS FUNCIONES DE PROGRAMACION DE OBRA CON DELPHIN 2026",
-    "durationSeconds": 652
+    "videoId": "2gO8WyctqMk",
+    "title": "OpenCode: Probablemente la mejor herramienta Open Source para programar",
+    "durationSeconds": 4087
   },
   {
     "videoId": "C7NLf7K7hLA",
     "title": "Escribe tu primera línea de código | Curso de Programación Básica",
     "durationSeconds": 262
-  },
-  {
-    "videoId": "h32jnhkyJC4",
-    "title": "Especial Google I/O - Noticias de programación de campusMVP #20: tercera semana de mayo de 2021",
-    "durationSeconds": 1036
-  },
-  {
-    "videoId": "Muu46DqYLe4",
-    "title": "DeepSeek vuelve a pegar fuerte: el nuevo modelo de programación de código abierto supera a Claude!",
-    "durationSeconds": 1012
   }
 ]
