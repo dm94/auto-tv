@@ -15,9 +15,9 @@
     "durationSeconds": 2205
   },
   {
-    "videoId": "ST1EJuQUb1o",
-    "title": "Los peligros de la IA | ¿Qué hay realmente en juego? | RTVE Noticias",
-    "durationSeconds": 445
+    "videoId": "0YGn_naRfyk",
+    "title": "¿Vulnerabilidad poscuántica?: empresas de IA lanzan nuevas alertas de seguridad • FRANCE 24",
+    "durationSeconds": 561
   },
   {
     "videoId": "_K3kpcbQVdQ",
@@ -25,9 +25,9 @@
     "durationSeconds": 2202
   },
   {
-    "videoId": "0YGn_naRfyk",
-    "title": "¿Vulnerabilidad poscuántica?: empresas de IA lanzan nuevas alertas de seguridad • FRANCE 24",
-    "durationSeconds": 561
+    "videoId": "rMZHIjz9tls",
+    "title": "Investigadores de Anthropic alertan de que la IA podría aniquilar a la humanidad | RTVE Noticias",
+    "durationSeconds": 104
   },
   {
     "videoId": "fqiXTsXt0c4",
@@ -35,18 +35,18 @@
     "durationSeconds": 2556
   },
   {
-    "videoId": "rMZHIjz9tls",
-    "title": "Investigadores de Anthropic alertan de que la IA podría aniquilar a la humanidad | RTVE Noticias",
-    "durationSeconds": 104
-  },
-  {
-    "videoId": "aN0D-Obj_C0",
-    "title": "NOTICIAS IA: La nueva IA de META es una BESTIA",
-    "durationSeconds": 2648
-  },
-  {
     "videoId": "BjgF0KWaVmE",
     "title": "“Posible riesgo para la humanidad”: líderes de la inteligencia artificial imploran mayor regulación",
     "durationSeconds": 382
+  },
+  {
+    "videoId": "79f3tOpzBb8",
+    "title": "El CEO de Anthropic pide frenar la IA | RTVE Noticias",
+    "durationSeconds": 89
+  },
+  {
+    "videoId": "ST1EJuQUb1o",
+    "title": "Los peligros de la IA | ¿Qué hay realmente en juego? | RTVE Noticias",
+    "durationSeconds": 445
   }
 ]
