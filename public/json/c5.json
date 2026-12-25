@@ -1,5 +1,10 @@
 [
   {
+    "videoId": "Baprgv4Q7E4",
+    "title": "uPLC v7 (Ultima version con muchas novedades)",
+    "durationSeconds": 391
+  },
+  {
     "videoId": "p2WA672HrdI",
     "title": "La forma CORRECTA de programar con IA en 2026: Spec Driven Development",
     "durationSeconds": 1110
@@ -10,9 +15,14 @@
     "durationSeconds": 144
   },
   {
-    "videoId": "Muu46DqYLe4",
-    "title": "DeepSeek vuelve a pegar fuerte: el nuevo modelo de programación de código abierto supera a Claude!",
-    "durationSeconds": 1012
+    "videoId": "zsfFG5ket6k",
+    "title": "Noticias programación: Opus 5.6 la lía, ¿baja calidad de Software?, Fuentes con modelos #CaféCodely",
+    "durationSeconds": 3855
+  },
+  {
+    "videoId": "loChuqHo3-A",
+    "title": "Aprende Rust en 15 Minutos 🦀 (Lenguaje de Programación Moderno)",
+    "durationSeconds": 1230
   },
   {
     "videoId": "0fexIOD9YVg",
@@ -20,14 +30,14 @@
     "durationSeconds": 979
   },
   {
-    "videoId": "C7NLf7K7hLA",
-    "title": "Escribe tu primera línea de código | Curso de Programación Básica",
-    "durationSeconds": 262
+    "videoId": "YCUM6SxWcyE",
+    "title": "¿Aprender a programar en 2026 será obsoleto?",
+    "durationSeconds": 133
   },
   {
-    "videoId": "X3Xi3bvwqBg",
-    "title": "Novedades ENCY 3 | Programación CAM con inteligencia artificial en una pieza prismática",
-    "durationSeconds": 321
+    "videoId": "jczKNcFtFoo",
+    "title": "Las mejores novedades de programación del 2021 | #laFunción 7x15",
+    "durationSeconds": 3584
   },
   {
     "videoId": "up8xmCQhKmI",
@@ -35,18 +45,8 @@
     "durationSeconds": 1389
   },
   {
-    "videoId": "mKRvQE6rPJs",
-    "title": "Domina GitHub desde Cero para Programar con IA (Curso Completo)",
-    "durationSeconds": 2740
-  },
-  {
-    "videoId": "SZ9YB16NgWo",
-    "title": "WhatsApp se actualiza con nuevos cambios en la interfaz y +10 funciones!",
-    "durationSeconds": 667
-  },
-  {
-    "videoId": "h32jnhkyJC4",
-    "title": "Especial Google I/O - Noticias de programación de campusMVP #20: tercera semana de mayo de 2021",
-    "durationSeconds": 1036
+    "videoId": "Muu46DqYLe4",
+    "title": "DeepSeek vuelve a pegar fuerte: el nuevo modelo de programación de código abierto supera a Claude!",
+    "durationSeconds": 1012
   }
 ]
