@@ -15,11 +15,6 @@
     "durationSeconds": 1485
   },
   {
-    "videoId": "8QARK6c7yR4",
-    "title": "NOTICIAS IA: Gemini Titanium, el nuevo modelo de Google que no podrás probar",
-    "durationSeconds": 2186
-  },
-  {
     "videoId": "ST1EJuQUb1o",
     "title": "Los peligros de la IA | ¿Qué hay realmente en juego? | RTVE Noticias",
     "durationSeconds": 445
@@ -30,14 +25,9 @@
     "durationSeconds": 2648
   },
   {
-    "videoId": "rMZHIjz9tls",
-    "title": "Investigadores de Anthropic alertan de que la IA podría aniquilar a la humanidad | RTVE Noticias",
-    "durationSeconds": 104
-  },
-  {
-    "videoId": "UNeiyDukdmY",
-    "title": "ÚLTIMA HORA IA| Cierre en OpenAI, peligro de ciberataques con IA y comunicación con animales",
-    "durationSeconds": 282
+    "videoId": "8QARK6c7yR4",
+    "title": "NOTICIAS IA: Gemini Titanium, el nuevo modelo de Google que no podrás probar",
+    "durationSeconds": 2186
   },
   {
     "videoId": "BjgF0KWaVmE",
@@ -48,5 +38,15 @@
     "videoId": "eYtkBCrMKUc",
     "title": "¿IA fuera de control? Los expertos en inteligencia artificial hacen sonar la alarma | DW Documental",
     "durationSeconds": 5332
+  },
+  {
+    "videoId": "rMZHIjz9tls",
+    "title": "Investigadores de Anthropic alertan de que la IA podría aniquilar a la humanidad | RTVE Noticias",
+    "durationSeconds": 104
+  },
+  {
+    "videoId": "v2VL2f1swjw",
+    "title": "Elon Musk asegura que la inteligencia artificial podría superar a la humana en cinco años",
+    "durationSeconds": 295
   }
 ]

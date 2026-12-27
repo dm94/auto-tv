@@ -1,10 +1,5 @@
 [
   {
-    "videoId": "Baprgv4Q7E4",
-    "title": "uPLC v7 (Ultima version con muchas novedades)",
-    "durationSeconds": 391
-  },
-  {
     "videoId": "p2WA672HrdI",
     "title": "La forma CORRECTA de programar con IA en 2026: Spec Driven Development",
     "durationSeconds": 1110
@@ -25,28 +20,33 @@
     "durationSeconds": 1230
   },
   {
+    "videoId": "VZe9tjqa9xw",
+    "title": "PROGRAMACIÓN para niños 👦 Conceptos básicos 💻 Parte 1",
+    "durationSeconds": 264
+  },
+  {
     "videoId": "mKRvQE6rPJs",
     "title": "Domina GitHub desde Cero para Programar con IA (Curso Completo)",
     "durationSeconds": 2740
   },
   {
-    "videoId": "zsfFG5ket6k",
-    "title": "Noticias programación: Opus 5.6 la lía, ¿baja calidad de Software?, Fuentes con modelos #CaféCodely",
-    "durationSeconds": 3855
-  },
-  {
-    "videoId": "FB8PLSVSsdo",
-    "title": "Domina Monday.com en 2026 | Proyectos, CRM y Programación con IA (Tutorial de Monday.com)",
-    "durationSeconds": 2081
-  },
-  {
-    "videoId": "CIokqIxOXKI",
-    "title": "Como activar el nuevo Siri AI de iOS 27",
-    "durationSeconds": 16
-  },
-  {
     "videoId": "0fexIOD9YVg",
     "title": "¿Qué tecnologías de programación aprender en 2026?",
     "durationSeconds": 979
+  },
+  {
+    "videoId": "C7NLf7K7hLA",
+    "title": "Escribe tu primera línea de código | Curso de Programación Básica",
+    "durationSeconds": 262
+  },
+  {
+    "videoId": "NNICQKFS3TU",
+    "title": "7 MCP que mejoran tu IA para programar",
+    "durationSeconds": 540
+  },
+  {
+    "videoId": "jczKNcFtFoo",
+    "title": "Las mejores novedades de programación del 2021 | #laFunción 7x15",
+    "durationSeconds": 3584
   }
 ]
