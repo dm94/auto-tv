@@ -10,24 +10,14 @@
     "durationSeconds": 144
   },
   {
-    "videoId": "Muu46DqYLe4",
-    "title": "DeepSeek vuelve a pegar fuerte: el nuevo modelo de programación de código abierto supera a Claude!",
-    "durationSeconds": 1012
-  },
-  {
     "videoId": "loChuqHo3-A",
     "title": "Aprende Rust en 15 Minutos 🦀 (Lenguaje de Programación Moderno)",
     "durationSeconds": 1230
   },
   {
-    "videoId": "Ge2cWYMgd_0",
-    "title": "Google ha REINVENTADO Antigravity (Tutorial desde CERO)",
-    "durationSeconds": 1926
-  },
-  {
-    "videoId": "CJlq9422LX0",
-    "title": "Así funcionan los NUEVOS Projects de Claude (y cómo configurarlos)",
-    "durationSeconds": 505
+    "videoId": "Muu46DqYLe4",
+    "title": "DeepSeek vuelve a pegar fuerte: el nuevo modelo de programación de código abierto supera a Claude!",
+    "durationSeconds": 1012
   },
   {
     "videoId": "mKRvQE6rPJs",
@@ -35,9 +25,19 @@
     "durationSeconds": 2740
   },
   {
+    "videoId": "CJlq9422LX0",
+    "title": "Así funcionan los NUEVOS Projects de Claude (y cómo configurarlos)",
+    "durationSeconds": 505
+  },
+  {
     "videoId": "CIokqIxOXKI",
     "title": "Como activar el nuevo Siri AI de iOS 27",
     "durationSeconds": 16
+  },
+  {
+    "videoId": "jczKNcFtFoo",
+    "title": "Las mejores novedades de programación del 2021 | #laFunción 7x15",
+    "durationSeconds": 3584
   },
   {
     "videoId": "C7NLf7K7hLA",
@@ -45,8 +45,8 @@
     "durationSeconds": 262
   },
   {
-    "videoId": "0fexIOD9YVg",
-    "title": "¿Qué tecnologías de programación aprender en 2026?",
-    "durationSeconds": 979
+    "videoId": "YCUM6SxWcyE",
+    "title": "¿Aprender a programar en 2026 será obsoleto?",
+    "durationSeconds": 133
   }
 ]
