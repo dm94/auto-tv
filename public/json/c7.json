@@ -1,10 +1,5 @@
 [
   {
-    "videoId": "PO1qMmwywZU",
-    "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
-    "durationSeconds": 2254
-  },
-  {
     "videoId": "EzVhTYrQcEM",
     "title": "🟣Cuán real es la amenaza de la IA para la humanidad y por qué nadie quiere frenar la carrera",
     "durationSeconds": 1485
@@ -20,24 +15,9 @@
     "durationSeconds": 2186
   },
   {
-    "videoId": "BjgF0KWaVmE",
-    "title": "“Posible riesgo para la humanidad”: líderes de la inteligencia artificial imploran mayor regulación",
-    "durationSeconds": 382
-  },
-  {
-    "videoId": "7nvTMLwTNxQ",
-    "title": "IA en 2027: Esto prometen los CEOs de las Big Tech",
-    "durationSeconds": 1130
-  },
-  {
     "videoId": "rMZHIjz9tls",
     "title": "Investigadores de Anthropic alertan de que la IA podría aniquilar a la humanidad | RTVE Noticias",
     "durationSeconds": 104
-  },
-  {
-    "videoId": "79f3tOpzBb8",
-    "title": "El CEO de Anthropic pide frenar la IA | RTVE Noticias",
-    "durationSeconds": 89
   },
   {
     "videoId": "RImzhCbei-k",
@@ -45,8 +25,28 @@
     "durationSeconds": 495
   },
   {
-    "videoId": "KsSSJt2oI2o",
-    "title": "🟣Qué hizo la IA por su cuenta en 2026 para convertirse en una amenaza para la humanidad",
-    "durationSeconds": 1561
+    "videoId": "PO1qMmwywZU",
+    "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
+    "durationSeconds": 2254
+  },
+  {
+    "videoId": "7nvTMLwTNxQ",
+    "title": "IA en 2027: Esto prometen los CEOs de las Big Tech",
+    "durationSeconds": 1130
+  },
+  {
+    "videoId": "v2VL2f1swjw",
+    "title": "Elon Musk asegura que la inteligencia artificial podría superar a la humana en cinco años",
+    "durationSeconds": 295
+  },
+  {
+    "videoId": "79f3tOpzBb8",
+    "title": "El CEO de Anthropic pide frenar la IA | RTVE Noticias",
+    "durationSeconds": 89
+  },
+  {
+    "videoId": "BjgF0KWaVmE",
+    "title": "“Posible riesgo para la humanidad”: líderes de la inteligencia artificial imploran mayor regulación",
+    "durationSeconds": 382
   }
 ]
